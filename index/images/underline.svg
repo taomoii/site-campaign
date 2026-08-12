@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_栝鍣_1" data-name="栝鍣 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.66 32.66">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ffde00;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="6.39" cy="6.39" r="2.91"/>
+  <circle class="cls-1" cx="26.27" cy="6.39" r="2.91"/>
+  <circle class="cls-1" cx="6.39" cy="26.27" r="2.91"/>
+  <circle class="cls-1" cx="26.27" cy="26.27" r="2.91"/>
+</svg>
